@@ -8,7 +8,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -30,7 +30,7 @@
                             }
                         },
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png",
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png",
                             "valign": -0.2,
                             "halign": 0.5
                         }
@@ -41,7 +41,7 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Lidarr.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Lidarr.png"
                         },
                         "labels": {
                             "bottom": {
@@ -75,7 +75,7 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Prowlarr.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Prowlarr.png"
                         },
                         "labels": {
                             "bottom": {
@@ -109,7 +109,7 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Deluge.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Deluge.png"
                         },
                         "labels": {
                             "bottom": {
@@ -150,7 +150,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -173,7 +173,7 @@
                         },
                         "media": {
                             "valign": 0.1,
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
                         }
                     }
                 }
@@ -182,7 +182,7 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Fedora Linux.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Fedora Linux.png"
                         },
                         "labels": {
                             "bottom": {
@@ -197,7 +197,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Fedora.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Fedora.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -225,7 +225,7 @@
                             }
                         },
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Docker.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Docker.png"
                         }
                     }
                 }
@@ -234,7 +234,7 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Ansible.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Ansible.png"
                         },
                         "labels": {
                             "bottom": {
@@ -259,7 +259,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Commands.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Commands.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -272,7 +272,7 @@
                         ],
                         "background-control-action": 0,
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
                         }
                     }
                 }
@@ -281,7 +281,7 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Update.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Update.png"
                         },
                         "labels": {
                             "bottom": {
@@ -322,7 +322,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Github.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Github.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -345,7 +345,7 @@
                         },
                         "media": {
                             "halign": 0.2,
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
                         }
                     }
                 }
@@ -354,7 +354,7 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/MatchCraft.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/MatchCraft.png"
                         }
                     }
                 }
@@ -370,7 +370,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Home Lab - Github.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Home Lab - Github.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -398,7 +398,7 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/MatchCraft.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/MatchCraft.png"
                         }
                     }
                 }
@@ -414,7 +414,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -436,7 +436,7 @@
                             }
                         },
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
                         }
                     }
                 }
@@ -445,13 +445,13 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Flutter.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Flutter.png"
                         },
                         "actions": [
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Github - Flutter.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Github - Flutter.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -470,13 +470,13 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Godot.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Godot.png"
                         },
                         "actions": [
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Github - Godot.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Github - Godot.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -499,13 +499,13 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
                         },
                         "actions": [
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Main.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Main.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -531,7 +531,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Main.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Main.json",
                                     "deck_number": null
                                 }
                             }
@@ -553,7 +553,7 @@
                             }
                         },
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
                         }
                     }
                 }
@@ -578,7 +578,7 @@
                         ],
                         "background-control-action": 0,
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/AI.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/AI.png"
                         }
                     }
                 }
@@ -587,7 +587,7 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Arrs.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Arrs.png"
                         },
                         "labels": {
                             "bottom": {
@@ -602,7 +602,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Arr's.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Arr's.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -621,7 +621,7 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Youtube.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Youtube.png"
                         },
                         "actions": [
                             {
@@ -646,7 +646,7 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Facebook.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Facebook.png"
                         },
                         "actions": [
                             {
@@ -672,7 +672,7 @@
                 "states": {
                     "0": {
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Github.png",
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Github.png",
                             "loop": true,
                             "fps": 30,
                             "valign": 0.6
@@ -681,7 +681,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Github.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Github.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -702,7 +702,7 @@
                         "media": {
                             "halign": 0.1,
                             "size": 1.04,
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Commands.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Commands.png"
                         },
                         "labels": {
                             "bottom": {
@@ -717,7 +717,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Commands.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Commands.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -1000,7 +1000,7 @@
                         ],
                         "background-control-action": 0,
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png",
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png",
                             "halign": -0.30000000000000004
                         }
                     }
@@ -1070,7 +1070,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -1083,7 +1083,7 @@
                         ],
                         "background-control-action": 0,
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/HomeLab.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/HomeLab.png"
                         },
                         "labels": {
                             "bottom": {
@@ -1104,7 +1104,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/VS Code.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/VS Code.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -1117,7 +1117,7 @@
                         ],
                         "background-control-action": 0,
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/VS Code.png",
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/VS Code.png",
                             "valign": -0.30000000000000004
                         },
                         "labels": {
@@ -1495,7 +1495,7 @@
                             "color": null
                         },
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
                         }
                     }
                 }
@@ -1511,7 +1511,7 @@
                             {
                                 "id": "com_core447_DeckPlugin::ChangePage",
                                 "settings": {
-                                    "selected_page": "/home/jacob/.var/app/com.core447.StreamController/data/pages/Main.json",
+                                    "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Main.json",
                                     "deck_number": "WA3471M6ERE"
                                 }
                             }
@@ -1533,7 +1533,7 @@
                             }
                         },
                         "media": {
-                            "path": "/home/jacob/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png",
+                            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png",
                             "halign": 0.1
                         }
                     }
