@@ -81,6 +81,19 @@ def import_missing_icons(data: dict, target_assets_dir: Path, icons_dir: Path):
     return imported, still_missing
 
 
+def write_individual_pages(data: dict, pages_dir: Path) -> list[Path]:
+    written_pages: list[Path] = []
+    if not isinstance(data, dict):
+        return written_pages
+    pages_dir.mkdir(parents=True, exist_ok=True)
+    for page_key, page_content in data.items():
+        if isinstance(page_content, dict) and page_key.endswith(".json"):
+            page_file = pages_dir / page_key
+            page_file.write_text(json.dumps(page_content, indent=2) + "\n", encoding="utf-8")
+            written_pages.append(page_file)
+    return written_pages
+
+
 def collect_audit_info(data: dict, new_data_dir: Path):
     plugins = set()
     referenced_pages = set()
@@ -121,10 +134,10 @@ def collect_audit_info(data: dict, new_data_dir: Path):
 
 def main():
     parser = argparse.ArgumentParser(
-        description="Migrate StreamController JSON config and import missing icons from Icons folder."
+        description="Migrate StreamController JSON config, import missing icons, and split page files."
     )
     parser.add_argument("input_json", type=Path, help="Path to StreamController JSON config")
-    parser.add_argument("-o", "--output", type=Path, default=Path("migrated_config.json"), help="Output JSON file")
+    parser.add_argument("-o", "--output", type=Path, default=Path("migrated_config.json"), help="Output bundle JSON file")
     parser.add_argument("--old-prefix", default=DEFAULT_OLD_PREFIX, help="Old StreamController data directory prefix")
     parser.add_argument(
         "--new-data-dir", type=Path, default=DEFAULT_NEW_DATA_DIR, help="Target StreamController data directory"
@@ -139,7 +152,12 @@ def main():
         help="Destination Assets directory (defaults to <new-data-dir>/Assets/AssetManager/Assets)",
     )
     parser.add_argument("--deck-serial", default=None, help="Override deck_number serial (omit to keep existing)")
-    parser.add_argument("--dry-run", action="store_true", help="Preview changes without copying icons or writing output")
+    parser.add_argument(
+        "--no-split-pages",
+        action="store_true",
+        help="Skip writing individual page JSON files into <new-data-dir>/pages",
+    )
+    parser.add_argument("--dry-run", action="store_true", help="Preview changes without copying icons or writing files")
     args = parser.parse_args()
 
     raw = json.loads(args.input_json.read_text(encoding="utf-8"))
@@ -149,15 +167,27 @@ def main():
         if args.assets_dir is not None
         else Path(new_prefix) / "Assets" / "AssetManager" / "Assets"
     )
+    pages_dir = Path(new_prefix) / "pages"
 
     rewritten = rewrite_paths_and_serial(raw, args.old_prefix, new_prefix, args.deck_serial)
     imported, still_missing = import_missing_icons(rewritten, target_assets_dir, args.icons_dir)
-    audit = collect_audit_info(rewritten, Path(new_prefix))
 
+    written_pages: list[Path] = []
     if not args.dry_run:
         args.output.write_text(json.dumps(rewritten, indent=2) + "\n", encoding="utf-8")
+        if not args.no_split_pages:
+            written_pages = write_individual_pages(rewritten, pages_dir)
 
-    print(f"{'Would write' if args.dry_run else 'Wrote'} migrated config to: {args.output}")
+    audit = collect_audit_info(rewritten, Path(new_prefix))
+
+    print(f"{'Would write' if args.dry_run else 'Wrote'} migrated bundle to: {args.output}")
+    if not args.no_split_pages:
+        if args.dry_run:
+            page_names = [k for k, v in rewritten.items() if isinstance(v, dict) and k.endswith(".json")]
+            print(f"Would write {len(page_names)} individual page file(s) to: {pages_dir}")
+        else:
+            print(f"Wrote {len(written_pages)} individual page file(s) to: {pages_dir}")
+
     print(f"Target data dir exists: {audit['data_dir_exists']} ({new_prefix})")
     print(f"Icons folder scanned: {args.icons_dir} (exists: {args.icons_dir.is_dir()})")
     print(f"Icons imported: {len(imported)}")
