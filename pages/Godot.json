@@ -213,11 +213,11 @@
                     1
                   ],
                   [
-                    13,
+                    15,
                     1
                   ],
                   [
-                    13,
+                    15,
                     0
                   ],
                   [
@@ -248,22 +248,57 @@
             {
               "id": "com_core447_OSPlugin::Hotkey",
               "settings": {
-                "keys": []
-              }
-            },
-            {
-              "id": "com_core447_OSPlugin::Hotkey",
-              "settings": {
                 "keys": [
                   [
-                    63,
+                    29,
                     1
                   ],
                   [
-                    63,
+                    42,
+                    1
+                  ],
+                  [
+                    15,
+                    1
+                  ],
+                  [
+                    15,
+                    0
+                  ],
+                  [
+                    42,
+                    0
+                  ],
+                  [
+                    29,
                     0
                   ]
                 ]
+              },
+              "event-assignments": {
+                "Key Down": null,
+                "Key Up": null,
+                "Key Short Up": null,
+                "Key Hold Start": null,
+                "Key Hold Stop": null,
+                "Dial Down": null,
+                "Dial Up": null,
+                "Dial Short Up": null,
+                "Dial Hold Start": null,
+                "Dial Hold Stop": null,
+                "Dial Turn CW": null,
+                "Dial Turn CCW": "Key Down",
+                "Dial Touchscreen Short Press": null,
+                "Dial Touchscreen Long Press": null,
+                "Touchscreen Drag Left": null,
+                "Touchscreen Drag Right": null
+              }
+            },
+            {
+              "id": "com_core447_OSPlugin::OpenInBrowser",
+              "settings": {
+                "url": "https://computerg767.ca",
+                "new_window": true
               },
               "event-assignments": {
                 "Key Down": null,
@@ -293,7 +328,7 @@
           ],
           "background-control-action": 0,
           "media": {
-            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png",
+            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
             "halign": -0.30000000000000004
           }
         }
