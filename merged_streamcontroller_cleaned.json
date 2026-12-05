@@ -4537,7 +4537,7 @@
           "0": {
             "actions": [
               {
-                "id": "com_core447_battery::Battery",
+                "id": "com_core447-Battery::Battery",
                 "settings": {
                   "show_percentage": true
                 }
