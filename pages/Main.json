@@ -18,24 +18,37 @@
           "actions": [
             {
               "id": "com_core447-Battery::Battery",
-              "settings": {
-                "show_percentage": true
-              }
+              "settings": {}
             }
           ],
-          "image-control-action": 0,
+          "image-control-action": 1,
           "label-control-actions": [
-            0,
-            0,
-            0
+            1,
+            1,
+            1
           ],
           "background-control-action": 0,
           "labels": {
+            "top": {
+              "font-family": "DejaVu Sans",
+              "style": "normal",
+              "font-size": 22.0,
+              "font-weight": 400,
+              "alignment": "center"
+            },
+            "center": {
+              "font-family": "DejaVu Sans",
+              "style": "normal",
+              "font-size": 28.0,
+              "font-weight": 700,
+              "alignment": "center"
+            },
             "bottom": {
               "font-family": "DejaVu Sans",
               "style": "normal",
-              "font-size": 34.0,
-              "font-weight": 400
+              "font-size": 24.0,
+              "font-weight": 400,
+              "alignment": "center"
             }
           },
           "media": {
