@@ -33,7 +33,7 @@
               "id": "com_core447_OSPlugin::WriteText",
               "settings": {
                 "delay": 0.01,
-                "text": "sudo dnf upgrade --refresh -y"
+                "text": "update"
               }
             }
           ],
