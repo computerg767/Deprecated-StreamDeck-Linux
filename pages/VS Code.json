@@ -133,6 +133,39 @@
           "background-control-action": 0
         }
       }
+    },
+    "1x1": {
+      "states": {
+        "0": {
+          "actions": [
+            {
+              "id": "com_core447_OSPlugin::RunCommand",
+              "settings": {
+                "command": "bash -lc 'cd \"/home/dev-laptop/.var/app/com.core447.StreamController/data\" && ./scripts/clean_check.sh'"
+              }
+            }
+          ],
+          "media": {
+            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Reset.png"
+          },
+          "labels": {
+            "bottom": {
+              "text": "Clean & Check",
+              "font-family": "DejaVu Sans",
+              "style": "normal",
+              "font-size": 24.0,
+              "font-weight": 400
+            }
+          },
+          "image-control-action": 0,
+          "label-control-actions": [
+            0,
+            0,
+            0
+          ],
+          "background-control-action": 0
+        }
+      }
     }
   },
   "dials": {
