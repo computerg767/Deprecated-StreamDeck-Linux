@@ -32,10 +32,11 @@ Assets and page files are referenced from a Linux Flatpak StreamController setup
 
 - **Pages:** `/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/`
 - **Assets:** `/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/`
-- **Synced Bundles:** `migrated_config.json` and `merged_streamcontroller_cleaned.json` are kept aligned with the updated page layouts.
+- **Synced Bundles:** `migrated_config.json` and `merged_streamcontroller_cleaned.json` are kept aligned with the updated page layouts and `Main.json`.
 
 ## 📝 Notes & TODOs Found in Config
 
+- **Days Until date format fix (`com_codeNinja_DaysUntil::DaysUntilAction`):** Resolved the issue where the countdown button rendered three yellow lines by updating target/event dates from hyphenated `2027-02-07` to slash-delimited `2027/02/07` to match the plugin's `%Y/%m/%d` format (`calculate_days_until`).
 - **Project path placeholder:** `RunCommand` actions in `VS Code.json` and `Flutter Build.json` reference `/home/dev-laptop/.var/app/com.core447.StreamController/data` as a placeholder path—update it to your Flutter game project directory on Fedora 45 if different.
 - **Unwired buttons:** `Commands.json` (`2x0` Docker, `3x0` Ansible), `Github - Flutter.json` (`1x0` MatchCraft), and `Github - Godot.json` (`1x0` MatchCraft) currently have icons/labels without assigned `actions`.
 - **Navigation target checks:** `Github - Godot.json` (`0x0`) references `Home Lab - Github.json`, and `Godot.json` (`0x0`) routes back to `Main.json` rather than `Home Lab.json`.
@@ -45,5 +46,5 @@ Assets and page files are referenced from a Linux Flatpak StreamController setup
 
 1. Run `./scripts/setup_fedora.sh` once on Fedora 45 to install build dependencies and verify Flutter targets (`flutter doctor -v`).
 2. Make all scripts executable with `chmod +x scripts/*.sh` and copy the `.json` page files into `/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/` (adjusting paths or deck ID `WA3471M6ERE` if needed).
-3. Ensure matching PNG/animated assets exist in `/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/` and confirm the official **OS Plugin** (`com_core447_OSPlugin`) is enabled in StreamController.
+3. Ensure matching PNG/animated assets exist in `/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/` and confirm the official **OS Plugin** (`com_core447_OSPlugin`) and **Days Until** (`com_codeNinja_DaysUntil`) plugin are enabled in StreamController, with dates formatted as `YYYY/MM/DD`.
 4. Reload pages in StreamController, verify your Flutter project path on the **Build All**, **Linux**, **Android**, and **Clean & Check** keys, and check any remaining unwired or WIP navigation keys.
