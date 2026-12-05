@@ -413,9 +413,25 @@
       "1x0": {
         "states": {
           "0": {
+            "actions": [
+              {
+                "id": "com_core447_OSPlugin::OpenInBrowser",
+                "settings": {
+                  "url": "https://github.com/computerg767/MatchCraft-Godot",
+                  "new_window": false
+                }
+              }
+            ],
             "media": {
               "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/MatchCraft.png"
-            }
+            },
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0
           }
         }
       }
