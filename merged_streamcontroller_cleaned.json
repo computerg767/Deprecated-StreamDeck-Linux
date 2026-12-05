@@ -5173,6 +5173,105 @@
             }
           }
         }
+      },
+      "1x0": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_OSPlugin::RunCommand",
+                "settings": {
+                  "command": "bash -lc 'cd \"/home/dev-laptop/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh'"
+                }
+              }
+            ],
+            "media": {
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Flutter.png"
+            },
+            "labels": {
+              "bottom": {
+                "text": "Build All",
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              }
+            },
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0
+          }
+        }
+      },
+      "2x0": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_OSPlugin::RunCommand",
+                "settings": {
+                  "command": "bash -lc 'cd \"/home/dev-laptop/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh . --no-web --no-android'"
+                }
+              }
+            ],
+            "media": {
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Fedora Linux.png"
+            },
+            "labels": {
+              "bottom": {
+                "text": "Linux",
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              }
+            },
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0
+          }
+        }
+      },
+      "3x0": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_OSPlugin::RunCommand",
+                "settings": {
+                  "command": "bash -lc 'cd \"/home/dev-laptop/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh . --no-linux --no-android'"
+                }
+              }
+            ],
+            "media": {
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Android.png"
+            },
+            "labels": {
+              "bottom": {
+                "text": "Android",
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              }
+            },
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0
+          }
+        }
       }
     },
     "dials": {
