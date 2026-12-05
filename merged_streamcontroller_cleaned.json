@@ -4532,7 +4532,39 @@
       ]
     },
     "keys": {
-      "3x1": {},
+      "3x1": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_battery::Battery",
+                "settings": {
+                  "show_percentage": true
+                }
+              }
+            ],
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0,
+            "labels": {
+              "bottom": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 34.0,
+                "font-weight": 400
+              }
+            },
+            "media": {
+              "valign": null,
+              "size": 0.78
+            }
+          }
+        }
+      },
       "1x1": {
         "states": {
           "0": {
