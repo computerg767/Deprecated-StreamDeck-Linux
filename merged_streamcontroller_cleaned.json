@@ -4537,7 +4537,7 @@
           "0": {
             "actions": [
               {
-                "id": "com_core447-Battery::Battery",
+                "id": "com_core447_Battery::BatteryPercentage",
                 "settings": {}
               }
             ],
@@ -4753,6 +4753,54 @@
               0
             ],
             "background-control-action": 0
+          }
+        }
+      },
+      "0x1": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_codeNinja_DaysUntil::DaysUntilAction",
+                "settings": {
+                  "target_date": "2027/02/07",
+                  "date": "2027/02/07",
+                  "label": "Disney World Trip"
+                }
+              }
+            ],
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0,
+            "labels": {
+              "top": {
+                "text": "Disney",
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 20.0,
+                "font-weight": 400,
+                "alignment": "center"
+              },
+              "center": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 28.0,
+                "font-weight": 700,
+                "alignment": "center"
+              },
+              "bottom": {
+                "text": "Days",
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 22.0,
+                "font-weight": 400,
+                "alignment": "center"
+              }
+            }
           }
         }
       }

@@ -17,7 +17,7 @@
         "0": {
           "actions": [
             {
-              "id": "com_core447-Battery::Battery",
+              "id": "com_core447_Battery::BatteryPercentage",
               "settings": {}
             }
           ],
@@ -105,7 +105,7 @@
             {
               "id": "com_core447_DeckPlugin::ChangePage",
               "settings": {
-                "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
+                "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
                 "deck_number": "WA3471M6ERE"
               }
             }
@@ -118,7 +118,7 @@
           ],
           "background-control-action": 0,
           "media": {
-            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/HomeLab.png"
+            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/HomeLab.png"
           },
           "labels": {
             "bottom": {
@@ -139,7 +139,7 @@
             {
               "id": "com_core447_DeckPlugin::ChangePage",
               "settings": {
-                "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/VS Code.json",
+                "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/VS Code.json",
                 "deck_number": "WA3471M6ERE"
               }
             }
@@ -152,7 +152,7 @@
           ],
           "background-control-action": 0,
           "media": {
-            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/VS Code.png",
+            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/VS Code.png",
             "valign": -0.30000000000000004
           },
           "labels": {
@@ -209,13 +209,13 @@
             {
               "id": "com_core447_DeckPlugin::ChangePage",
               "settings": {
-                "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/Food.json",
+                "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Food.json",
                 "deck_number": "WA3471M6ERE"
               }
             }
           ],
           "media": {
-            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Food.png"
+            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Food.png"
           },
           "labels": {
             "bottom": {
@@ -233,6 +233,54 @@
             0
           ],
           "background-control-action": 0
+        }
+      }
+    },
+    "0x1": {
+      "states": {
+        "0": {
+          "actions": [
+            {
+              "id": "com_codeNinja_DaysUntil::DaysUntilAction",
+              "settings": {
+                "target_date": "2027/02/07",
+                "date": "2027/02/07",
+                "label": "Disney World Trip"
+              }
+            }
+          ],
+          "image-control-action": 0,
+          "label-control-actions": [
+            0,
+            0,
+            0
+          ],
+          "background-control-action": 0,
+          "labels": {
+            "top": {
+              "text": "Disney",
+              "font-family": "DejaVu Sans",
+              "style": "normal",
+              "font-size": 20.0,
+              "font-weight": 400,
+              "alignment": "center"
+            },
+            "center": {
+              "font-family": "DejaVu Sans",
+              "style": "normal",
+              "font-size": 28.0,
+              "font-weight": 700,
+              "alignment": "center"
+            },
+            "bottom": {
+              "text": "Days",
+              "font-family": "DejaVu Sans",
+              "style": "normal",
+              "font-size": 22.0,
+              "font-weight": 400,
+              "alignment": "center"
+            }
+          }
         }
       }
     }
@@ -366,7 +414,7 @@
           ],
           "background-control-action": 0,
           "media": {
-            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
+            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
             "halign": -0.30000000000000004
           }
         }
@@ -508,7 +556,7 @@
           ],
           "background-control-action": 0,
           "media": {
-            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
+            "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
           }
         }
       }

@@ -3,27 +3,21 @@ set -euo pipefail
 
 FLATPAK_ID="com.core447.StreamController"
 DATA_DIR="$HOME/.var/app/${FLATPAK_ID}/data"
-PLUGIN_DIR_1="${DATA_DIR}/plugins/com_core447-Battery"
-PLUGIN_DIR_2="${DATA_DIR}/plugins/com_core447_battery"
+PLUGIN_DIR="${DATA_DIR}/plugins/com_core447_Battery"
 
-echo "==> Checking installed Battery plugin directories..."
-ls -la "${DATA_DIR}/plugins" 2>/dev/null || true
+echo "==> Checking com_core447_Battery plugin folder..."
+ls -la "$PLUGIN_DIR" 2>/dev/null || true
 
-for d in "$PLUGIN_DIR_1" "$PLUGIN_DIR_2"; do
-  if [ -d "$d" ]; then
-    echo "==> Found plugin folder: $d"
-    if [ -f "$d/requirements.txt" ]; then
-      echo "==> Installing Python requirements for $(basename "$d")..."
-      flatpak run --command=pip "$FLATPAK_ID" install --user -r "$d/requirements.txt" || true
-    fi
-  fi
-done
+if [ -f "$PLUGIN_DIR/requirements.txt" ]; then
+  echo "==> Installing Python requirements for com_core447_Battery..."
+  flatpak run --command=pip "$FLATPAK_ID" install --user -r "$PLUGIN_DIR/requirements.txt" || true
+fi
 
-echo "==> Granting Flatpak system-bus access for UPower / system battery info..."
+echo "==> Granting Flatpak system-bus access for UPower..."
 flatpak override --user --system-talk-name=org.freedesktop.UPower "$FLATPAK_ID" || true
 
-echo "==> Checking local battery / UPower status..."
-upower -i "$(upower -e | grep -i BAT | head -n 1)" 2>/dev/null || cat /sys/class/power_supply/BAT*/capacity 2>/dev/null || echo "No battery device detected via upower/sysfs"
+echo "==> Checking UPower / power supply devices..."
+upower -e 2>/dev/null || ls -la /sys/class/power_supply/ 2>/dev/null || echo "No power supply devices found"
 
-echo "==> Recent StreamController Flatpak logs (battery / plugin errors):"
-flatpak run --command=sh "$FLATPAK_ID" -c 'tail -n 80 ~/.var/app/com.core447.StreamController/logs/*.log 2>/dev/null || true' | grep -i -E "battery|error|exception|plugin" | tail -n 30 || true
+echo "==> Recent com_core447_Battery log lines:"
+flatpak run --command=sh "$FLATPAK_ID" -c 'tail -n 100 ~/.var/app/com.core447.StreamController/logs/*.log 2>/dev/null || true' | grep -i -E "com_core447_Battery|battery" | tail -n 30 || true
