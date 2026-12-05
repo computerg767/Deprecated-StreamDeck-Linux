@@ -35,9 +35,16 @@ def build_icon_lookup(icons_dir: Path) -> dict[str, Path]:
     return lookup
 
 
-def import_missing_icons(data: dict, target_assets_dir: Path, icons_dir: Path):
+def import_missing_icons(
+    data: dict,
+    target_assets_dir: Path,
+    icons_dir: Path,
+    overwrite_icons: bool = False,
+    dry_run: bool = False,
+):
     icon_lookup = build_icon_lookup(icons_dir)
     imported = []
+    skipped_existing = []
     still_missing = []
     seen_targets = set()
 
@@ -55,30 +62,38 @@ def import_missing_icons(data: dict, target_assets_dir: Path, icons_dir: Path):
                 for _, state in states.items():
                     if not isinstance(state, dict):
                         continue
-                    media = state.get("media") or {}
+                    media = state.get("media")
+                    if not isinstance(media, dict):
+                        continue
                     media_path_str = media.get("path")
                     if not isinstance(media_path_str, str) or not media_path_str:
                         continue
 
                     target_path = Path(media_path_str)
-                    if target_path.exists():
+                    source_icon = icon_lookup.get(target_path.name.lower())
+
+                    if target_path.exists() and not overwrite_icons:
+                        key = (page_name, str(target_path))
+                        if key not in seen_targets:
+                            seen_targets.add(key)
+                            skipped_existing.append((page_name, str(target_path)))
                         continue
 
-                    source_icon = icon_lookup.get(target_path.name.lower())
                     if source_icon is not None:
                         dest_path = target_assets_dir / target_path.name
-                        dest_path.parent.mkdir(parents=True, exist_ok=True)
-                        if not dest_path.exists():
-                            shutil.copy2(source_icon, dest_path)
+                        if not dry_run:
+                            dest_path.parent.mkdir(parents=True, exist_ok=True)
+                            if overwrite_icons or not dest_path.exists():
+                                shutil.copy2(source_icon, dest_path)
                         media["path"] = str(dest_path)
                         key = (str(source_icon), str(dest_path))
                         if key not in seen_targets:
                             seen_targets.add(key)
                             imported.append((page_name, source_icon.name, str(dest_path)))
-                    else:
+                    elif not target_path.exists():
                         still_missing.append((page_name, str(target_path)))
 
-    return imported, still_missing
+    return imported, skipped_existing, still_missing
 
 
 def write_individual_pages(data: dict, pages_dir: Path) -> list[Path]:
@@ -94,10 +109,13 @@ def write_individual_pages(data: dict, pages_dir: Path) -> list[Path]:
     return written_pages
 
 
-def collect_audit_info(data: dict, new_data_dir: Path):
+def collect_audit_info(data: dict, new_data_dir: Path, pages_dir: Path, split_pages: bool):
     plugins = set()
     referenced_pages = set()
     missing_pages = []
+    bundle_page_names = {
+        k for k, v in data.items() if isinstance(v, dict) and k.endswith(".json")
+    }
 
     for page_name, page_cfg in data.items():
         if not isinstance(page_cfg, dict):
@@ -113,15 +131,28 @@ def collect_audit_info(data: dict, new_data_dir: Path):
                 for _, state in states.items():
                     if not isinstance(state, dict):
                         continue
-                    for action in state.get("actions") or []:
+                    actions = state.get("actions")
+                    if not isinstance(actions, list):
+                        continue
+                    for action in actions:
+                        if not isinstance(action, dict):
+                            continue
                         action_id = action.get("id", "")
-                        if "::" in action_id:
+                        if isinstance(action_id, str) and "::" in action_id:
                             plugins.add(action_id.split("::", 1)[0])
-                        settings = action.get("settings") or {}
+                        settings = action.get("settings")
+                        if not isinstance(settings, dict):
+                            continue
                         selected_page = settings.get("selected_page")
                         if isinstance(selected_page, str) and selected_page:
                             referenced_pages.add(selected_page)
-                            if not Path(selected_page).exists():
+                            target_page = Path(selected_page)
+                            will_be_written = (
+                                split_pages
+                                and target_page.parent == pages_dir
+                                and target_page.name in bundle_page_names
+                            )
+                            if not target_page.exists() and not will_be_written:
                                 missing_pages.append((page_name, selected_page))
 
     return {
@@ -153,6 +184,11 @@ def main():
     )
     parser.add_argument("--deck-serial", default=None, help="Override deck_number serial (omit to keep existing)")
     parser.add_argument(
+        "--overwrite-icons",
+        action="store_true",
+        help="Overwrite existing files in destination Assets directory when found in --icons-dir",
+    )
+    parser.add_argument(
         "--no-split-pages",
         action="store_true",
         help="Skip writing individual page JSON files into <new-data-dir>/pages",
@@ -170,7 +206,13 @@ def main():
     pages_dir = Path(new_prefix) / "pages"
 
     rewritten = rewrite_paths_and_serial(raw, args.old_prefix, new_prefix, args.deck_serial)
-    imported, still_missing = import_missing_icons(rewritten, target_assets_dir, args.icons_dir)
+    imported, skipped_existing, still_missing = import_missing_icons(
+        rewritten,
+        target_assets_dir,
+        args.icons_dir,
+        overwrite_icons=args.overwrite_icons,
+        dry_run=args.dry_run,
+    )
 
     written_pages: list[Path] = []
     if not args.dry_run:
@@ -178,7 +220,7 @@ def main():
         if not args.no_split_pages:
             written_pages = write_individual_pages(rewritten, pages_dir)
 
-    audit = collect_audit_info(rewritten, Path(new_prefix))
+    audit = collect_audit_info(rewritten, Path(new_prefix), pages_dir, split_pages=not args.no_split_pages)
 
     print(f"{'Would write' if args.dry_run else 'Wrote'} migrated bundle to: {args.output}")
     if not args.no_split_pages:
@@ -190,9 +232,14 @@ def main():
 
     print(f"Target data dir exists: {audit['data_dir_exists']} ({new_prefix})")
     print(f"Icons folder scanned: {args.icons_dir} (exists: {args.icons_dir.is_dir()})")
-    print(f"Icons imported: {len(imported)}")
+    print(f"Icons {'to import' if args.dry_run else 'imported'}: {len(imported)}")
     for page_name, icon_name, dest in imported:
         print(f"  + [{page_name}] {icon_name} -> {dest}")
+
+    if skipped_existing:
+        print(f"\nIcons already present at target (skipped): {len(skipped_existing)}")
+        for page_name, existing_path in skipped_existing:
+            print(f"  = [{page_name}] {existing_path}")
 
     if still_missing:
         print("\nIcons still missing (not found in Icons folder or target path):")
@@ -204,7 +251,7 @@ def main():
         print(f"  - {p}")
 
     if audit["missing_pages"]:
-        print("\nReferenced pages NOT found on disk:")
+        print("\nReferenced pages NOT found on disk or in bundle:")
         for src_page, target in audit["missing_pages"]:
             print(f"  - [{src_page}] -> {target}")
 

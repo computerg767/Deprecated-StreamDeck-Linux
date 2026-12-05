@@ -1,0 +1,142 @@
+{
+  "keys": {
+    "0x0": {
+      "states": {
+        "0": {
+          "actions": [
+            {
+              "id": "com_core447_DeckPlugin::ChangePage",
+              "settings": {
+                "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
+                "deck_number": "WA3471M6ERE"
+              }
+            }
+          ],
+          "media": {
+            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png",
+            "valign": -0.2,
+            "halign": 0.5
+          },
+          "image-control-action": 0,
+          "label-control-actions": [
+            0,
+            0,
+            0
+          ],
+          "background-control-action": 0,
+          "labels": {
+            "bottom": {
+              "text": null,
+              "font-family": "DejaVu Sans",
+              "style": "normal",
+              "font-size": 24.0,
+              "font-weight": 400
+            }
+          }
+        }
+      }
+    },
+    "1x0": {
+      "states": {
+        "0": {
+          "actions": [
+            {
+              "id": "com_core447_OSPlugin::OpenInBrowser",
+              "settings": {
+                "url": "https://lidarr.computerg767.ca",
+                "new_window": false
+              }
+            }
+          ],
+          "media": {
+            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Lidarr.png"
+          },
+          "labels": {
+            "bottom": {
+              "text": "Lidarr",
+              "font-family": "DejaVu Sans",
+              "style": "normal",
+              "font-size": 24.0,
+              "font-weight": 400
+            }
+          },
+          "image-control-action": 0,
+          "label-control-actions": [
+            0,
+            0,
+            0
+          ],
+          "background-control-action": 0
+        }
+      }
+    },
+    "2x0": {
+      "states": {
+        "0": {
+          "actions": [
+            {
+              "id": "com_core447_OSPlugin::OpenInBrowser",
+              "settings": {
+                "url": "https://prowlarr.computerg767.ca",
+                "new_window": false
+              }
+            }
+          ],
+          "media": {
+            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Prowlarr.png"
+          },
+          "labels": {
+            "bottom": {
+              "text": "Prowlarr",
+              "font-family": "DejaVu Sans",
+              "style": "normal",
+              "font-size": 24.0,
+              "font-weight": 400
+            }
+          },
+          "image-control-action": 0,
+          "label-control-actions": [
+            0,
+            0,
+            0
+          ],
+          "background-control-action": 0
+        }
+      }
+    },
+    "3x0": {
+      "states": {
+        "0": {
+          "actions": [
+            {
+              "id": "com_core447_OSPlugin::OpenInBrowser",
+              "settings": {
+                "url": "https://deluge.computerg767.ca",
+                "new_window": false
+              }
+            }
+          ],
+          "media": {
+            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Deluge.png"
+          },
+          "labels": {
+            "bottom": {
+              "text": "Deluge",
+              "font-family": "DejaVu Sans",
+              "style": "normal",
+              "font-size": 24.0,
+              "font-weight": 400
+            }
+          },
+          "image-control-action": 0,
+          "label-control-actions": [
+            0,
+            0,
+            0
+          ],
+          "background-control-action": 0
+        }
+      }
+    }
+  }
+}

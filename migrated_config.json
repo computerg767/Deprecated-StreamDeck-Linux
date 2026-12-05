@@ -24,7 +24,16 @@
               0,
               0
             ],
-            "background-control-action": 0
+            "background-control-action": 0,
+            "labels": {
+              "bottom": {
+                "text": null,
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              }
+            }
           }
         }
       },
@@ -35,7 +44,7 @@
               {
                 "id": "com_core447_OSPlugin::OpenInBrowser",
                 "settings": {
-                  "url": "lidarr.computerg767.ca",
+                  "url": "https://lidarr.computerg767.ca",
                   "new_window": false
                 }
               }
@@ -69,7 +78,7 @@
               {
                 "id": "com_core447_OSPlugin::OpenInBrowser",
                 "settings": {
-                  "url": "prowlarr.computerg767.ca",
+                  "url": "https://prowlarr.computerg767.ca",
                   "new_window": false
                 }
               }
@@ -103,7 +112,7 @@
               {
                 "id": "com_core447_OSPlugin::OpenInBrowser",
                 "settings": {
-                  "url": "deluge.computerg767.ca",
+                  "url": "https://deluge.computerg767.ca",
                   "new_window": false
                 }
               }
@@ -156,7 +165,16 @@
               0,
               0
             ],
-            "background-control-action": 0
+            "background-control-action": 0,
+            "labels": {
+              "bottom": {
+                "text": null,
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              }
+            }
           }
         }
       },
@@ -319,7 +337,16 @@
               0,
               0
             ],
-            "background-control-action": 0
+            "background-control-action": 0,
+            "labels": {
+              "bottom": {
+                "text": null,
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              }
+            }
           }
         }
       },
@@ -401,7 +428,16 @@
               0,
               0
             ],
-            "background-control-action": 0
+            "background-control-action": 0,
+            "labels": {
+              "bottom": {
+                "text": null,
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              }
+            }
           }
         }
       },
@@ -496,7 +532,7 @@
                 "id": "com_core447_DeckPlugin::ChangePage",
                 "settings": {
                   "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Main.json",
-                  "deck_number": "WA3471M6ERE"
+                  "deck_number": null
                 }
               }
             ],
@@ -509,7 +545,16 @@
               0,
               0
             ],
-            "background-control-action": 0
+            "background-control-action": 0,
+            "labels": {
+              "bottom": {
+                "text": null,
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 26.0,
+                "font-weight": 400
+              }
+            }
           }
         }
       },
@@ -683,6 +728,814 @@
               0
             ],
             "background-control-action": 0
+          }
+        }
+      },
+      "0x1": {}
+    },
+    "dials": {
+      "3": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_gapls_AudioControl::AdjustVolume",
+                "settings": {}
+              }
+            ],
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0,
+            "labels": {
+              "top": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 18.0,
+                "font-weight": 400,
+                "outline_width": 1
+              },
+              "bottom": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 30.0,
+                "font-weight": 400
+              }
+            }
+          }
+        }
+      },
+      "2": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_MediaPlugin::Next",
+                "settings": {
+                  "show_label": false,
+                  "show_thumbnail": false
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": null,
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": "Key Down",
+                  "Dial Turn CCW": null,
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              },
+              {
+                "id": "com_core447_MediaPlugin::Previous",
+                "settings": {
+                  "show_label": false,
+                  "show_thumbnail": false
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": null,
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": null,
+                  "Dial Turn CCW": "Key Down",
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              },
+              {
+                "id": "com_core447_MediaPlugin::Info",
+                "settings": {
+                  "show_label": true,
+                  "show_thumbnail": true,
+                  "seperator_text": "--"
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": null,
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": null,
+                  "Dial Turn CCW": null,
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              },
+              {
+                "id": "com_core447_MediaPlugin::PlayPause",
+                "settings": {
+                  "show_label": false,
+                  "show_thumbnail": false
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": "Key Down",
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": null,
+                  "Dial Turn CCW": null,
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              }
+            ],
+            "image-control-action": 2,
+            "label-control-actions": [
+              2,
+              2,
+              2
+            ],
+            "background-control-action": 2,
+            "labels": {
+              "top": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 38.0,
+                "font-weight": 400
+              },
+              "center": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 38.0,
+                "font-weight": 400
+              },
+              "bottom": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 38.0,
+                "font-weight": 400
+              }
+            },
+            "media": {
+              "size": null
+            }
+          }
+        }
+      },
+      "1": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_OSPlugin::Hotkey",
+                "settings": {
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      13,
+                      1
+                    ],
+                    [
+                      13,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": null,
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": "Key Down",
+                  "Dial Turn CCW": null,
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              },
+              {
+                "id": "com_core447_OSPlugin::Hotkey",
+                "settings": {
+                  "keys": []
+                }
+              },
+              {
+                "id": "com_core447_OSPlugin::Hotkey",
+                "settings": {
+                  "keys": [
+                    [
+                      63,
+                      1
+                    ],
+                    [
+                      63,
+                      0
+                    ]
+                  ]
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": "Key Down",
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": null,
+                  "Dial Turn CCW": null,
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              }
+            ],
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0,
+            "media": {
+              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png",
+              "halign": -0.30000000000000004
+            }
+          }
+        }
+      }
+    }
+  },
+  "Main.json": {
+    "brightness": {
+      "value": 75
+    },
+    "auto-change": {
+      "enable": false,
+      "wm_class": "",
+      "title": "",
+      "stay_on_page": true,
+      "decks": [
+        "WA3471M6ERE"
+      ]
+    },
+    "keys": {
+      "3x1": {},
+      "1x1": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_Speedtest::Speedtest",
+                "settings": {}
+              }
+            ],
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0,
+            "labels": {
+              "top": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 28.0,
+                "font-weight": 400,
+                "alignment": "center"
+              },
+              "center": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              },
+              "bottom": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 26.0,
+                "font-weight": 400
+              }
+            }
+          }
+        }
+      },
+      "0x0": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_DeckPlugin::ChangePage",
+                "settings": {
+                  "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
+                  "deck_number": "WA3471M6ERE"
+                }
+              }
+            ],
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0,
+            "media": {
+              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/HomeLab.png"
+            },
+            "labels": {
+              "bottom": {
+                "text": "HomeLab",
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              }
+            }
+          }
+        }
+      },
+      "1x0": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_DeckPlugin::ChangePage",
+                "settings": {
+                  "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/VS Code.json",
+                  "deck_number": "WA3471M6ERE"
+                }
+              }
+            ],
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0,
+            "media": {
+              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/VS Code.png",
+              "valign": -0.30000000000000004
+            },
+            "labels": {
+              "bottom": {
+                "text": "VS Code",
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              }
+            }
+          }
+        }
+      },
+      "2x1": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_Weather::Weather",
+                "settings": {
+                  "unit": 1,
+                  "lat": "43.26",
+                  "lon": "-79.87"
+                }
+              }
+            ],
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0,
+            "labels": {
+              "bottom": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 34.0,
+                "font-weight": 400
+              }
+            },
+            "media": {
+              "valign": null,
+              "size": 0.78
+            }
+          }
+        }
+      }
+    },
+    "dials": {
+      "3": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_gapls_AudioControl::AdjustVolume",
+                "settings": {
+                  "use-standard": true,
+                  "volume-adjust": 0.0,
+                  "pulse-name": "alsa_output.pci-0000_00_1f.3.hdmi-stereo"
+                }
+              }
+            ],
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0,
+            "labels": {
+              "top": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 18.0,
+                "font-weight": 400
+              },
+              "bottom": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 30.0,
+                "font-weight": 400,
+                "color": null,
+                "outline_color": null,
+                "outline_width": null
+              }
+            },
+            "media": {
+              "halign": null,
+              "valign": null,
+              "size": 1.0
+            },
+            "background": {
+              "color": null
+            }
+          }
+        }
+      },
+      "2": {
+        "states": {
+          "0": {
+            "media": {
+              "halign": null,
+              "size": 1.0
+            },
+            "actions": [
+              {
+                "id": "com_core447_MediaPlugin::Next",
+                "settings": {
+                  "show_label": true,
+                  "show_thumbnail": true
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": null,
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": "Key Down",
+                  "Dial Turn CCW": null,
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              },
+              {
+                "id": "com_core447_MediaPlugin::Previous",
+                "settings": {
+                  "show_label": true,
+                  "show_thumbnail": true
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": null,
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": null,
+                  "Dial Turn CCW": "Key Down",
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              },
+              {
+                "id": "com_core447_MediaPlugin::Info",
+                "settings": {
+                  "show_label": true,
+                  "show_thumbnail": true,
+                  "seperator_text": "--"
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": null,
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": null,
+                  "Dial Turn CCW": null,
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              },
+              {
+                "id": "com_core447_MediaPlugin::PlayPause",
+                "settings": {
+                  "show_label": false,
+                  "show_thumbnail": false
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": "Key Down",
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": null,
+                  "Dial Turn CCW": null,
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              }
+            ],
+            "image-control-action": 2,
+            "label-control-actions": [
+              2,
+              2,
+              2
+            ],
+            "background-control-action": 2,
+            "labels": {
+              "bottom": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 38.0,
+                "font-weight": 400,
+                "outline_width": 1,
+                "alignment": "center"
+              },
+              "top": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 38.0,
+                "font-weight": 400,
+                "alignment": "center",
+                "outline_width": 0
+              },
+              "center": {
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 38.0,
+                "font-weight": 400
+              }
+            },
+            "background": {
+              "color": null
+            }
+          }
+        }
+      },
+      "1": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_OSPlugin::Hotkey",
+                "settings": {
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      13,
+                      1
+                    ],
+                    [
+                      13,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": null,
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": "Key Down",
+                  "Dial Turn CCW": null,
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              },
+              {
+                "id": "com_core447_OSPlugin::Hotkey",
+                "settings": {
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      12,
+                      1
+                    ],
+                    [
+                      12,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": null,
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": null,
+                  "Dial Turn CCW": "Key Down",
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              },
+              {
+                "id": "com_core447_OSPlugin::Hotkey",
+                "settings": {
+                  "keys": [
+                    [
+                      63,
+                      1
+                    ],
+                    [
+                      63,
+                      0
+                    ]
+                  ]
+                },
+                "event-assignments": {
+                  "Key Down": null,
+                  "Key Up": null,
+                  "Key Short Up": null,
+                  "Key Hold Start": null,
+                  "Key Hold Stop": null,
+                  "Dial Down": "Key Down",
+                  "Dial Up": null,
+                  "Dial Short Up": null,
+                  "Dial Hold Start": null,
+                  "Dial Hold Stop": null,
+                  "Dial Turn CW": null,
+                  "Dial Turn CCW": null,
+                  "Dial Touchscreen Short Press": null,
+                  "Dial Touchscreen Long Press": null,
+                  "Touchscreen Drag Left": null,
+                  "Touchscreen Drag Right": null
+                }
+              }
+            ],
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0,
+            "background": {
+              "color": null
+            },
+            "media": {
+              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
+            }
+          }
+        }
+      }
+    }
+  },
+  "VS Code.json": {
+    "keys": {
+      "0x0": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_DeckPlugin::ChangePage",
+                "settings": {
+                  "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Main.json",
+                  "deck_number": "WA3471M6ERE"
+                }
+              }
+            ],
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0,
+            "labels": {
+              "bottom": {
+                "text": null,
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              }
+            },
+            "media": {
+              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png",
+              "halign": 0.1
+            }
           }
         }
       }

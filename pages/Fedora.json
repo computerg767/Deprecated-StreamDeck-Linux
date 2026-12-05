@@ -1,0 +1,63 @@
+{
+  "keys": {
+    "0x0": {
+      "states": {
+        "0": {
+          "actions": [
+            {
+              "id": "com_core447_DeckPlugin::ChangePage",
+              "settings": {
+                "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/Commands.json",
+                "deck_number": "WA3471M6ERE"
+              }
+            }
+          ],
+          "media": {
+            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
+          },
+          "image-control-action": 0,
+          "label-control-actions": [
+            0,
+            0,
+            0
+          ],
+          "background-control-action": 0
+        }
+      }
+    },
+    "1x0": {
+      "states": {
+        "0": {
+          "actions": [
+            {
+              "id": "com_core447_OSPlugin::WriteText",
+              "settings": {
+                "delay": 0.01,
+                "text": "sudo dnf upgrade --refresh -y"
+              }
+            }
+          ],
+          "media": {
+            "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Update.png"
+          },
+          "labels": {
+            "bottom": {
+              "text": "Update",
+              "font-family": "DejaVu Sans",
+              "style": "normal",
+              "font-size": 24.0,
+              "font-weight": 400
+            }
+          },
+          "image-control-action": 0,
+          "label-control-actions": [
+            0,
+            0,
+            0
+          ],
+          "background-control-action": 0
+        }
+      }
+    }
+  }
+}
