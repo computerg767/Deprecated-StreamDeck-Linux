@@ -624,6 +624,40 @@
           }
         }
       },
+      "0x1": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_OSPlugin::OpenInBrowser",
+                "settings": {
+                  "url": "https://dash.cloudflare.com/46c22af4c0bf2937585f8584e72caf69/home",
+                  "new_window": false
+                }
+              }
+            ],
+            "media": {
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/CloudFlare.png"
+            },
+            "labels": {
+              "bottom": {
+                "text": "CloudFlare",
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              }
+            },
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0
+          }
+        }
+      },
       "1x0": {
         "states": {
           "0": {
@@ -796,8 +830,7 @@
             "background-control-action": 0
           }
         }
-      },
-      "0x1": {}
+      }
     },
     "dials": {
       "3": {
