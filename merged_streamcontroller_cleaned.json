@@ -522,6 +522,40 @@
             "background-control-action": 0
           }
         }
+      },
+      "3x0": {
+        "states": {
+          "0": {
+            "actions": [
+              {
+                "id": "com_core447_OSPlugin::OpenInBrowser",
+                "settings": {
+                  "url": "https://github.com/computerg767",
+                  "new_window": false
+                }
+              }
+            ],
+            "media": {
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Github.png"
+            },
+            "labels": {
+              "bottom": {
+                "text": "Home",
+                "font-family": "DejaVu Sans",
+                "style": "normal",
+                "font-size": 24.0,
+                "font-weight": 400
+              }
+            },
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0
+          }
+        }
       }
     }
   },
@@ -1488,11 +1522,9 @@
               0
             ],
             "background-control-action": 0,
-            "background": {
-              "color": null
-            },
             "media": {
-              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png",
+              "halign": -0.30000000000000004
             }
           }
         }
