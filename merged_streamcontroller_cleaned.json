@@ -353,9 +353,25 @@
       "1x0": {
         "states": {
           "0": {
+            "actions": [
+              {
+                "id": "com_core447_OSPlugin::OpenInBrowser",
+                "settings": {
+                  "url": "https://github.com/computerg767/MatchCraft-Flutter",
+                  "new_window": false
+                }
+              }
+            ],
             "media": {
               "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/MatchCraft.png"
-            }
+            },
+            "image-control-action": 0,
+            "label-control-actions": [
+              0,
+              0,
+              0
+            ],
+            "background-control-action": 0
           }
         }
       }
@@ -1412,42 +1428,7 @@
               {
                 "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "keys": [
-                    [
-                      29,
-                      1
-                    ],
-                    [
-                      12,
-                      1
-                    ],
-                    [
-                      12,
-                      0
-                    ],
-                    [
-                      29,
-                      0
-                    ]
-                  ]
-                },
-                "event-assignments": {
-                  "Key Down": null,
-                  "Key Up": null,
-                  "Key Short Up": null,
-                  "Key Hold Start": null,
-                  "Key Hold Stop": null,
-                  "Dial Down": null,
-                  "Dial Up": null,
-                  "Dial Short Up": null,
-                  "Dial Hold Start": null,
-                  "Dial Hold Stop": null,
-                  "Dial Turn CW": null,
-                  "Dial Turn CCW": "Key Down",
-                  "Dial Touchscreen Short Press": null,
-                  "Dial Touchscreen Long Press": null,
-                  "Touchscreen Drag Left": null,
-                  "Touchscreen Drag Right": null
+                  "keys": []
                 }
               },
               {
