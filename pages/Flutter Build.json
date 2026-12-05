@@ -15,15 +15,7 @@
           "media": {
             "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
           },
-          "labels": {
-            "bottom": {
-              "text": "Return",
-              "font-family": "DejaVu Sans",
-              "style": "normal",
-              "font-size": 24.0,
-              "font-weight": 400
-            }
-          },
+          "labels": {},
           "image-control-action": 0,
           "label-control-actions": [
             0,
@@ -48,15 +40,7 @@
           "media": {
             "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Flutter.png"
           },
-          "labels": {
-            "bottom": {
-              "text": "Build All",
-              "font-family": "DejaVu Sans",
-              "style": "normal",
-              "font-size": 24.0,
-              "font-weight": 400
-            }
-          },
+          "labels": {},
           "image-control-action": 0,
           "label-control-actions": [
             0,
@@ -81,15 +65,7 @@
           "media": {
             "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Fedora Linux.png"
           },
-          "labels": {
-            "bottom": {
-              "text": "Linux",
-              "font-family": "DejaVu Sans",
-              "style": "normal",
-              "font-size": 24.0,
-              "font-weight": 400
-            }
-          },
+          "labels": {},
           "image-control-action": 0,
           "label-control-actions": [
             0,
@@ -114,15 +90,7 @@
           "media": {
             "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Android.png"
           },
-          "labels": {
-            "bottom": {
-              "text": "Android",
-              "font-family": "DejaVu Sans",
-              "style": "normal",
-              "font-size": 24.0,
-              "font-weight": 400
-            }
-          },
+          "labels": {},
           "image-control-action": 0,
           "label-control-actions": [
             0,
@@ -147,15 +115,7 @@
           "media": {
             "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Reset.png"
           },
-          "labels": {
-            "bottom": {
-              "text": "Clean & Check",
-              "font-family": "DejaVu Sans",
-              "style": "normal",
-              "font-size": 24.0,
-              "font-weight": 400
-            }
-          },
+          "labels": {},
           "image-control-action": 0,
           "label-control-actions": [
             0,

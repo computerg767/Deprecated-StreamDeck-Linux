@@ -172,15 +172,7 @@
           "media": {
             "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Food.png"
           },
-          "labels": {
-            "bottom": {
-              "text": "Food",
-              "font-family": "DejaVu Sans",
-              "style": "normal",
-              "font-size": 24.0,
-              "font-weight": 400
-            }
-          },
+          "labels": {},
           "image-control-action": 0,
           "label-control-actions": [
             0,

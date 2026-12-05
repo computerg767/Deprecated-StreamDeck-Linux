@@ -1740,13 +1740,13 @@
               {
                 "id": "com_core447_DeckPlugin::ChangePage",
                 "settings": {
-                  "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Github.json",
+                  "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/Github.json",
                   "deck_number": "WA3471M6ERE"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png",
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png",
               "halign": 0.2
             },
             "image-control-action": 0,
@@ -1781,7 +1781,7 @@
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/MatchCraft.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/MatchCraft.png"
             },
             "image-control-action": 0,
             "label-control-actions": [
@@ -1800,23 +1800,15 @@
               {
                 "id": "com_core447_DeckPlugin::ChangePage",
                 "settings": {
-                  "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Flutter Build.json",
+                  "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/Flutter Build.json",
                   "deck_number": "WA3471M6ERE"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Flutter.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Flutter.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Build All",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -1957,7 +1949,7 @@
             ],
             "background-control-action": 0,
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
               "halign": -0.30000000000000004
             }
           }
@@ -2099,7 +2091,7 @@
             ],
             "background-control-action": 0,
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -4588,7 +4580,7 @@
               {
                 "id": "com_core447_DeckPlugin::ChangePage",
                 "settings": {
-                  "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
+                  "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/Home Lab.json",
                   "deck_number": "WA3471M6ERE"
                 }
               }
@@ -4601,7 +4593,7 @@
             ],
             "background-control-action": 0,
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/HomeLab.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/HomeLab.png"
             },
             "labels": {
               "bottom": {
@@ -4622,7 +4614,7 @@
               {
                 "id": "com_core447_DeckPlugin::ChangePage",
                 "settings": {
-                  "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/VS Code.json",
+                  "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/VS Code.json",
                   "deck_number": "WA3471M6ERE"
                 }
               }
@@ -4635,7 +4627,7 @@
             ],
             "background-control-action": 0,
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/VS Code.png",
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/VS Code.png",
               "valign": -0.30000000000000004
             },
             "labels": {
@@ -4692,23 +4684,15 @@
               {
                 "id": "com_core447_DeckPlugin::ChangePage",
                 "settings": {
-                  "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Food.json",
+                  "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/Food.json",
                   "deck_number": "WA3471M6ERE"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Food.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Food.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Food",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -4849,7 +4833,7 @@
             ],
             "background-control-action": 0,
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
               "halign": -0.30000000000000004
             }
           }
@@ -4991,7 +4975,7 @@
             ],
             "background-control-action": 0,
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -5180,7 +5164,7 @@
               {
                 "id": "com_core447_DeckPlugin::ChangePage",
                 "settings": {
-                  "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Main.json",
+                  "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/Main.json",
                   "deck_number": "WA3471M6ERE"
                 }
               }
@@ -5202,7 +5186,7 @@
               }
             },
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png",
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png",
               "halign": 0.1
             }
           }
@@ -5215,22 +5199,14 @@
               {
                 "id": "com_core447_OSPlugin::RunCommand",
                 "settings": {
-                  "command": "bash -lc 'cd \"/home/computerg767/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh'"
+                  "command": "bash -lc 'cd \"/home/dev-laptop/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh'"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Flutter.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Flutter.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Build All",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -5248,22 +5224,14 @@
               {
                 "id": "com_core447_OSPlugin::RunCommand",
                 "settings": {
-                  "command": "bash -lc 'cd \"/home/computerg767/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh . --no-web --no-android'"
+                  "command": "bash -lc 'cd \"/home/dev-laptop/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh . --no-web --no-android'"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Fedora Linux.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Fedora Linux.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Linux",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -5281,22 +5249,14 @@
               {
                 "id": "com_core447_OSPlugin::RunCommand",
                 "settings": {
-                  "command": "bash -lc 'cd \"/home/computerg767/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh . --no-linux --no-android'"
+                  "command": "bash -lc 'cd \"/home/dev-laptop/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh . --no-linux --no-android'"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Android.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Android.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Android",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -5314,22 +5274,14 @@
               {
                 "id": "com_core447_OSPlugin::RunCommand",
                 "settings": {
-                  "command": "bash -lc 'cd \"/home/computerg767/.var/app/com.core447.StreamController/data\" && ./scripts/clean_check.sh'"
+                  "command": "bash -lc 'cd \"/home/dev-laptop/.var/app/com.core447.StreamController/data\" && ./scripts/clean_check.sh'"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Reset.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Reset.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Clean & Check",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -5470,7 +5422,7 @@
             ],
             "background-control-action": 0,
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
               "halign": -0.30000000000000004
             }
           }
@@ -5612,7 +5564,7 @@
             ],
             "background-control-action": 0,
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -5801,23 +5753,15 @@
               {
                 "id": "com_core447_DeckPlugin::ChangePage",
                 "settings": {
-                  "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Main.json",
+                  "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/Main.json",
                   "deck_number": "WA3471M6ERE"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Return",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -5841,17 +5785,9 @@
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/DoorDash.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/DoorDash.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "DoorDash",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -5875,17 +5811,9 @@
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Kelseys.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Kelseys.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Kelseys",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -5909,17 +5837,9 @@
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/OpenTable.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/OpenTable.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "OpenTable",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -5943,17 +5863,9 @@
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/LittleCeasers.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/LittleCeasers.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Little Caesars",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -5977,17 +5889,9 @@
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Dominos.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Dominos.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Dominos",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -6128,7 +6032,7 @@
             ],
             "background-control-action": 0,
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
               "halign": -0.30000000000000004
             }
           }
@@ -6270,7 +6174,7 @@
             ],
             "background-control-action": 0,
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -6459,23 +6363,15 @@
               {
                 "id": "com_core447_DeckPlugin::ChangePage",
                 "settings": {
-                  "selected_page": "/home/computerg767/.var/app/com.core447.StreamController/data/pages/Github - Flutter.json",
+                  "selected_page": "/home/dev-laptop/.var/app/com.core447.StreamController/data/pages/Github - Flutter.json",
                   "deck_number": "WA3471M6ERE"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Return.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Return",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -6493,22 +6389,14 @@
               {
                 "id": "com_core447_OSPlugin::RunCommand",
                 "settings": {
-                  "command": "bash -lc 'cd \"/home/computerg767/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh'"
+                  "command": "bash -lc 'cd \"/home/dev-laptop/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh'"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Flutter.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Flutter.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Build All",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -6526,22 +6414,14 @@
               {
                 "id": "com_core447_OSPlugin::RunCommand",
                 "settings": {
-                  "command": "bash -lc 'cd \"/home/computerg767/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh . --no-web --no-android'"
+                  "command": "bash -lc 'cd \"/home/dev-laptop/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh . --no-web --no-android'"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Fedora Linux.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Fedora Linux.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Linux",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -6559,22 +6439,14 @@
               {
                 "id": "com_core447_OSPlugin::RunCommand",
                 "settings": {
-                  "command": "bash -lc 'cd \"/home/computerg767/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh . --no-linux --no-android'"
+                  "command": "bash -lc 'cd \"/home/dev-laptop/.var/app/com.core447.StreamController/data\" && ./scripts/build_all.sh . --no-linux --no-android'"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Android.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Android.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Android",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -6592,22 +6464,14 @@
               {
                 "id": "com_core447_OSPlugin::RunCommand",
                 "settings": {
-                  "command": "bash -lc 'cd \"/home/computerg767/.var/app/com.core447.StreamController/data\" && ./scripts/clean_check.sh'"
+                  "command": "bash -lc 'cd \"/home/dev-laptop/.var/app/com.core447.StreamController/data\" && ./scripts/clean_check.sh'"
                 }
               }
             ],
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Reset.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Reset.png"
             },
-            "labels": {
-              "bottom": {
-                "text": "Clean & Check",
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 24.0,
-                "font-weight": 400
-              }
-            },
+            "labels": {},
             "image-control-action": 0,
             "label-control-actions": [
               0,
@@ -6748,7 +6612,7 @@
             ],
             "background-control-action": 0,
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Tabs.png",
               "halign": -0.30000000000000004
             }
           }
@@ -6890,7 +6754,7 @@
             ],
             "background-control-action": 0,
             "media": {
-              "path": "/home/computerg767/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
