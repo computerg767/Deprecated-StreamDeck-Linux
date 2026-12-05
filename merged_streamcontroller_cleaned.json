@@ -248,10 +248,26 @@
           "0": {
             "actions": [
               {
-                "id": "com_core447_MediaPlugin::Next",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      13,
+                      1
+                    ],
+                    [
+                      13,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -273,10 +289,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Previous",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      12,
+                      1
+                    ],
+                    [
+                      12,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -298,36 +330,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Info",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": true,
-                  "show_thumbnail": true,
-                  "seperator_text": "--"
-                },
-                "event-assignments": {
-                  "Key Down": null,
-                  "Key Up": null,
-                  "Key Short Up": null,
-                  "Key Hold Start": null,
-                  "Key Hold Stop": null,
-                  "Dial Down": null,
-                  "Dial Up": null,
-                  "Dial Short Up": null,
-                  "Dial Hold Start": null,
-                  "Dial Hold Stop": null,
-                  "Dial Turn CW": null,
-                  "Dial Turn CCW": null,
-                  "Dial Touchscreen Short Press": null,
-                  "Dial Touchscreen Long Press": null,
-                  "Touchscreen Drag Left": null,
-                  "Touchscreen Drag Right": null
-                }
-              },
-              {
-                "id": "com_core447_MediaPlugin::PlayPause",
-                "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      11,
+                      1
+                    ],
+                    [
+                      11,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -349,35 +371,15 @@
                 }
               }
             ],
-            "image-control-action": 2,
+            "image-control-action": 0,
             "label-control-actions": [
-              2,
-              2,
-              2
+              0,
+              0,
+              0
             ],
-            "background-control-action": 2,
-            "labels": {
-              "top": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "center": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "bottom": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              }
-            },
+            "background-control-action": 0,
             "media": {
-              "size": null
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -666,10 +668,26 @@
           "0": {
             "actions": [
               {
-                "id": "com_core447_MediaPlugin::Next",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      13,
+                      1
+                    ],
+                    [
+                      13,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -691,10 +709,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Previous",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      12,
+                      1
+                    ],
+                    [
+                      12,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -716,36 +750,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Info",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": true,
-                  "show_thumbnail": true,
-                  "seperator_text": "--"
-                },
-                "event-assignments": {
-                  "Key Down": null,
-                  "Key Up": null,
-                  "Key Short Up": null,
-                  "Key Hold Start": null,
-                  "Key Hold Stop": null,
-                  "Dial Down": null,
-                  "Dial Up": null,
-                  "Dial Short Up": null,
-                  "Dial Hold Start": null,
-                  "Dial Hold Stop": null,
-                  "Dial Turn CW": null,
-                  "Dial Turn CCW": null,
-                  "Dial Touchscreen Short Press": null,
-                  "Dial Touchscreen Long Press": null,
-                  "Touchscreen Drag Left": null,
-                  "Touchscreen Drag Right": null
-                }
-              },
-              {
-                "id": "com_core447_MediaPlugin::PlayPause",
-                "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      11,
+                      1
+                    ],
+                    [
+                      11,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -767,35 +791,15 @@
                 }
               }
             ],
-            "image-control-action": 2,
+            "image-control-action": 0,
             "label-control-actions": [
-              2,
-              2,
-              2
+              0,
+              0,
+              0
             ],
-            "background-control-action": 2,
-            "labels": {
-              "top": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "center": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "bottom": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              }
-            },
+            "background-control-action": 0,
             "media": {
-              "size": null
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -1038,10 +1042,26 @@
           "0": {
             "actions": [
               {
-                "id": "com_core447_MediaPlugin::Next",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      13,
+                      1
+                    ],
+                    [
+                      13,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -1063,10 +1083,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Previous",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      12,
+                      1
+                    ],
+                    [
+                      12,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -1088,36 +1124,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Info",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": true,
-                  "show_thumbnail": true,
-                  "seperator_text": "--"
-                },
-                "event-assignments": {
-                  "Key Down": null,
-                  "Key Up": null,
-                  "Key Short Up": null,
-                  "Key Hold Start": null,
-                  "Key Hold Stop": null,
-                  "Dial Down": null,
-                  "Dial Up": null,
-                  "Dial Short Up": null,
-                  "Dial Hold Start": null,
-                  "Dial Hold Stop": null,
-                  "Dial Turn CW": null,
-                  "Dial Turn CCW": null,
-                  "Dial Touchscreen Short Press": null,
-                  "Dial Touchscreen Long Press": null,
-                  "Touchscreen Drag Left": null,
-                  "Touchscreen Drag Right": null
-                }
-              },
-              {
-                "id": "com_core447_MediaPlugin::PlayPause",
-                "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      11,
+                      1
+                    ],
+                    [
+                      11,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -1139,35 +1165,15 @@
                 }
               }
             ],
-            "image-control-action": 2,
+            "image-control-action": 0,
             "label-control-actions": [
-              2,
-              2,
-              2
+              0,
+              0,
+              0
             ],
-            "background-control-action": 2,
-            "labels": {
-              "top": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "center": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "bottom": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              }
-            },
+            "background-control-action": 0,
             "media": {
-              "size": null
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -1411,10 +1417,26 @@
           "0": {
             "actions": [
               {
-                "id": "com_core447_MediaPlugin::Next",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      13,
+                      1
+                    ],
+                    [
+                      13,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -1436,10 +1458,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Previous",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      12,
+                      1
+                    ],
+                    [
+                      12,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -1461,36 +1499,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Info",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": true,
-                  "show_thumbnail": true,
-                  "seperator_text": "--"
-                },
-                "event-assignments": {
-                  "Key Down": null,
-                  "Key Up": null,
-                  "Key Short Up": null,
-                  "Key Hold Start": null,
-                  "Key Hold Stop": null,
-                  "Dial Down": null,
-                  "Dial Up": null,
-                  "Dial Short Up": null,
-                  "Dial Hold Start": null,
-                  "Dial Hold Stop": null,
-                  "Dial Turn CW": null,
-                  "Dial Turn CCW": null,
-                  "Dial Touchscreen Short Press": null,
-                  "Dial Touchscreen Long Press": null,
-                  "Touchscreen Drag Left": null,
-                  "Touchscreen Drag Right": null
-                }
-              },
-              {
-                "id": "com_core447_MediaPlugin::PlayPause",
-                "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      11,
+                      1
+                    ],
+                    [
+                      11,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -1512,35 +1540,15 @@
                 }
               }
             ],
-            "image-control-action": 2,
+            "image-control-action": 0,
             "label-control-actions": [
-              2,
-              2,
-              2
+              0,
+              0,
+              0
             ],
-            "background-control-action": 2,
-            "labels": {
-              "top": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "center": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "bottom": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              }
-            },
+            "background-control-action": 0,
             "media": {
-              "size": null
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -1780,10 +1788,26 @@
           "0": {
             "actions": [
               {
-                "id": "com_core447_MediaPlugin::Next",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      13,
+                      1
+                    ],
+                    [
+                      13,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -1805,10 +1829,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Previous",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      12,
+                      1
+                    ],
+                    [
+                      12,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -1830,36 +1870,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Info",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": true,
-                  "show_thumbnail": true,
-                  "seperator_text": "--"
-                },
-                "event-assignments": {
-                  "Key Down": null,
-                  "Key Up": null,
-                  "Key Short Up": null,
-                  "Key Hold Start": null,
-                  "Key Hold Stop": null,
-                  "Dial Down": null,
-                  "Dial Up": null,
-                  "Dial Short Up": null,
-                  "Dial Hold Start": null,
-                  "Dial Hold Stop": null,
-                  "Dial Turn CW": null,
-                  "Dial Turn CCW": null,
-                  "Dial Touchscreen Short Press": null,
-                  "Dial Touchscreen Long Press": null,
-                  "Touchscreen Drag Left": null,
-                  "Touchscreen Drag Right": null
-                }
-              },
-              {
-                "id": "com_core447_MediaPlugin::PlayPause",
-                "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      11,
+                      1
+                    ],
+                    [
+                      11,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -1881,35 +1911,15 @@
                 }
               }
             ],
-            "image-control-action": 2,
+            "image-control-action": 0,
             "label-control-actions": [
-              2,
-              2,
-              2
+              0,
+              0,
+              0
             ],
-            "background-control-action": 2,
-            "labels": {
-              "top": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "center": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "bottom": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              }
-            },
+            "background-control-action": 0,
             "media": {
-              "size": null
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -2211,10 +2221,26 @@
           "0": {
             "actions": [
               {
-                "id": "com_core447_MediaPlugin::Next",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      13,
+                      1
+                    ],
+                    [
+                      13,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -2236,10 +2262,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Previous",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      12,
+                      1
+                    ],
+                    [
+                      12,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -2261,36 +2303,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Info",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": true,
-                  "show_thumbnail": true,
-                  "seperator_text": "--"
-                },
-                "event-assignments": {
-                  "Key Down": null,
-                  "Key Up": null,
-                  "Key Short Up": null,
-                  "Key Hold Start": null,
-                  "Key Hold Stop": null,
-                  "Dial Down": null,
-                  "Dial Up": null,
-                  "Dial Short Up": null,
-                  "Dial Hold Start": null,
-                  "Dial Hold Stop": null,
-                  "Dial Turn CW": null,
-                  "Dial Turn CCW": null,
-                  "Dial Touchscreen Short Press": null,
-                  "Dial Touchscreen Long Press": null,
-                  "Touchscreen Drag Left": null,
-                  "Touchscreen Drag Right": null
-                }
-              },
-              {
-                "id": "com_core447_MediaPlugin::PlayPause",
-                "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      11,
+                      1
+                    ],
+                    [
+                      11,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -2312,35 +2344,15 @@
                 }
               }
             ],
-            "image-control-action": 2,
+            "image-control-action": 0,
             "label-control-actions": [
-              2,
-              2,
-              2
+              0,
+              0,
+              0
             ],
-            "background-control-action": 2,
-            "labels": {
-              "top": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "center": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "bottom": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              }
-            },
+            "background-control-action": 0,
             "media": {
-              "size": null
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -2549,10 +2561,26 @@
           "0": {
             "actions": [
               {
-                "id": "com_core447_MediaPlugin::Next",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      13,
+                      1
+                    ],
+                    [
+                      13,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -2574,10 +2602,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Previous",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      12,
+                      1
+                    ],
+                    [
+                      12,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -2599,36 +2643,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Info",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": true,
-                  "show_thumbnail": true,
-                  "seperator_text": "--"
-                },
-                "event-assignments": {
-                  "Key Down": null,
-                  "Key Up": null,
-                  "Key Short Up": null,
-                  "Key Hold Start": null,
-                  "Key Hold Stop": null,
-                  "Dial Down": null,
-                  "Dial Up": null,
-                  "Dial Short Up": null,
-                  "Dial Hold Start": null,
-                  "Dial Hold Stop": null,
-                  "Dial Turn CW": null,
-                  "Dial Turn CCW": null,
-                  "Dial Touchscreen Short Press": null,
-                  "Dial Touchscreen Long Press": null,
-                  "Touchscreen Drag Left": null,
-                  "Touchscreen Drag Right": null
-                }
-              },
-              {
-                "id": "com_core447_MediaPlugin::PlayPause",
-                "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      11,
+                      1
+                    ],
+                    [
+                      11,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -2650,35 +2684,15 @@
                 }
               }
             ],
-            "image-control-action": 2,
+            "image-control-action": 0,
             "label-control-actions": [
-              2,
-              2,
-              2
+              0,
+              0,
+              0
             ],
-            "background-control-action": 2,
-            "labels": {
-              "top": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "center": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "bottom": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              }
-            },
+            "background-control-action": 0,
             "media": {
-              "size": null
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -3094,10 +3108,26 @@
           "0": {
             "actions": [
               {
-                "id": "com_core447_MediaPlugin::Next",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      13,
+                      1
+                    ],
+                    [
+                      13,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -3119,10 +3149,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Previous",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      12,
+                      1
+                    ],
+                    [
+                      12,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -3144,36 +3190,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Info",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": true,
-                  "show_thumbnail": true,
-                  "seperator_text": "--"
-                },
-                "event-assignments": {
-                  "Key Down": null,
-                  "Key Up": null,
-                  "Key Short Up": null,
-                  "Key Hold Start": null,
-                  "Key Hold Stop": null,
-                  "Dial Down": null,
-                  "Dial Up": null,
-                  "Dial Short Up": null,
-                  "Dial Hold Start": null,
-                  "Dial Hold Stop": null,
-                  "Dial Turn CW": null,
-                  "Dial Turn CCW": null,
-                  "Dial Touchscreen Short Press": null,
-                  "Dial Touchscreen Long Press": null,
-                  "Touchscreen Drag Left": null,
-                  "Touchscreen Drag Right": null
-                }
-              },
-              {
-                "id": "com_core447_MediaPlugin::PlayPause",
-                "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      11,
+                      1
+                    ],
+                    [
+                      11,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -3195,35 +3231,15 @@
                 }
               }
             ],
-            "image-control-action": 2,
+            "image-control-action": 0,
             "label-control-actions": [
-              2,
-              2,
-              2
+              0,
+              0,
+              0
             ],
-            "background-control-action": 2,
-            "labels": {
-              "top": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "center": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "bottom": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              }
-            },
+            "background-control-action": 0,
             "media": {
-              "size": null
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -3564,10 +3580,26 @@
           "0": {
             "actions": [
               {
-                "id": "com_core447_MediaPlugin::Next",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      13,
+                      1
+                    ],
+                    [
+                      13,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -3589,10 +3621,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Previous",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      12,
+                      1
+                    ],
+                    [
+                      12,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -3614,36 +3662,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Info",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": true,
-                  "show_thumbnail": true,
-                  "seperator_text": "--"
-                },
-                "event-assignments": {
-                  "Key Down": null,
-                  "Key Up": null,
-                  "Key Short Up": null,
-                  "Key Hold Start": null,
-                  "Key Hold Stop": null,
-                  "Dial Down": null,
-                  "Dial Up": null,
-                  "Dial Short Up": null,
-                  "Dial Hold Start": null,
-                  "Dial Hold Stop": null,
-                  "Dial Turn CW": null,
-                  "Dial Turn CCW": null,
-                  "Dial Touchscreen Short Press": null,
-                  "Dial Touchscreen Long Press": null,
-                  "Touchscreen Drag Left": null,
-                  "Touchscreen Drag Right": null
-                }
-              },
-              {
-                "id": "com_core447_MediaPlugin::PlayPause",
-                "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      11,
+                      1
+                    ],
+                    [
+                      11,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -3665,35 +3703,15 @@
                 }
               }
             ],
-            "image-control-action": 2,
+            "image-control-action": 0,
             "label-control-actions": [
-              2,
-              2,
-              2
+              0,
+              0,
+              0
             ],
-            "background-control-action": 2,
-            "labels": {
-              "top": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "center": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "bottom": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              }
-            },
+            "background-control-action": 0,
             "media": {
-              "size": null
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
@@ -3912,10 +3930,26 @@
           "0": {
             "actions": [
               {
-                "id": "com_core447_MediaPlugin::Next",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      13,
+                      1
+                    ],
+                    [
+                      13,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -3937,10 +3971,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Previous",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      12,
+                      1
+                    ],
+                    [
+                      12,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -3962,36 +4012,26 @@
                 }
               },
               {
-                "id": "com_core447_MediaPlugin::Info",
+                "id": "com_core447_OSPlugin::Hotkey",
                 "settings": {
-                  "show_label": true,
-                  "show_thumbnail": true,
-                  "seperator_text": "--"
-                },
-                "event-assignments": {
-                  "Key Down": null,
-                  "Key Up": null,
-                  "Key Short Up": null,
-                  "Key Hold Start": null,
-                  "Key Hold Stop": null,
-                  "Dial Down": null,
-                  "Dial Up": null,
-                  "Dial Short Up": null,
-                  "Dial Hold Start": null,
-                  "Dial Hold Stop": null,
-                  "Dial Turn CW": null,
-                  "Dial Turn CCW": null,
-                  "Dial Touchscreen Short Press": null,
-                  "Dial Touchscreen Long Press": null,
-                  "Touchscreen Drag Left": null,
-                  "Touchscreen Drag Right": null
-                }
-              },
-              {
-                "id": "com_core447_MediaPlugin::PlayPause",
-                "settings": {
-                  "show_label": false,
-                  "show_thumbnail": false
+                  "keys": [
+                    [
+                      29,
+                      1
+                    ],
+                    [
+                      11,
+                      1
+                    ],
+                    [
+                      11,
+                      0
+                    ],
+                    [
+                      29,
+                      0
+                    ]
+                  ]
                 },
                 "event-assignments": {
                   "Key Down": null,
@@ -4013,35 +4053,15 @@
                 }
               }
             ],
-            "image-control-action": 2,
+            "image-control-action": 0,
             "label-control-actions": [
-              2,
-              2,
-              2
+              0,
+              0,
+              0
             ],
-            "background-control-action": 2,
-            "labels": {
-              "top": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "center": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              },
-              "bottom": {
-                "font-family": "DejaVu Sans",
-                "style": "normal",
-                "font-size": 38.0,
-                "font-weight": 400
-              }
-            },
+            "background-control-action": 0,
             "media": {
-              "size": null
+              "path": "/home/dev-laptop/.var/app/com.core447.StreamController/data/Assets/AssetManager/Assets/Zoom.png"
             }
           }
         }
